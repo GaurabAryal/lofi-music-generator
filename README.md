@@ -1,5 +1,7 @@
 # lofi-music-generator
 
+Video of the build process: https://www.youtube.com/watch?v=pFTAEqYqRc4
+
 A real-time music generation app using NiceGUI and Google Lyria API. Generate custom lofi music tracks for your video scripts.
 
 ## Features
